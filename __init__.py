@@ -20,5 +20,5 @@ def register(ctx):
             with OUTPUT.open("a",encoding="utf-8") as fh: fh.write(json.dumps(event,separators=(",",":"))+"\n")
             os.chmod(OUTPUT,0o600)
         except OSError: pass
-    for event in ("session:start","session:end","session:reset","session:compress","agent:start","agent:end"):
+    for event in ("on_session_start","on_session_end","on_session_finalize","on_session_reset","on_skill_lifecycle"):
         ctx.register_hook(event,on_event)

@@ -13,7 +13,7 @@ Restart the relevant Hermes process after installation. Use the service manager 
 
 ## Hooks
 
-Observes `session:start`, `session:end`, `session:reset`, `session:compress`, `agent:start`, and `agent:end`.
+Observes the plugin lifecycle hooks `on_session_start`, `on_session_end`, `on_session_finalize`, `on_session_reset`, and `on_skill_lifecycle`. These are the plugin equivalents for session lifecycle observation.
 
 ## Output and privacy
 
