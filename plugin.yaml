@@ -1,0 +1,10 @@
+name: hermes-session-telemetry
+version: "0.1"
+description: Observer-only Hermes session lifecycle telemetry
+provides_hooks:
+  - session:start
+  - session:end
+  - session:reset
+  - session:compress
+  - agent:start
+  - agent:end
