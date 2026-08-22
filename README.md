@@ -13,7 +13,7 @@ Restart the relevant Hermes process after installation. Use the service manager 
 
 ## Hooks
 
-Observes the plugin lifecycle hooks `on_session_start`, `on_session_end`, `on_session_finalize`, `on_session_reset`, and `on_skill_lifecycle`. These are the plugin equivalents for session lifecycle observation.
+The plugin registers Hermes lifecycle hooks with keyword payloads (`**kwargs`), matching the current plugin contract. `on_session_start`, `on_session_end`, `on_session_finalize`, `on_session_reset`, and `on_skill_lifecycle`. These are the plugin equivalents for session lifecycle observation.
 
 ## Output and privacy
 
